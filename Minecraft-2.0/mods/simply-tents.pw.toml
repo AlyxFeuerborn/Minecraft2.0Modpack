@@ -1,0 +1,21 @@
+filename = 'simplytents-6.0-1.20.1.fabric.jar'
+name = 'Simply Tents'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '6.0-1.20.1.fabric'
+
+[download]
+hash = 'c155076e36cdfe0cde4e3cbd8322278555cb7859fbd60130f20826531f70868f864335137e41e1e38d14c81373cdcad7e6ea5544de2bc8ddf414e7fe15ddcdf3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/yWY7WWmg/versions/yfiRPRpR/simplytents-6.0-1.20.1.fabric.jar'
+
+[update.modrinth]
+mod-id = 'yWY7WWmg'
+version = 'yfiRPRpR'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
+type = 'REQUIRED'

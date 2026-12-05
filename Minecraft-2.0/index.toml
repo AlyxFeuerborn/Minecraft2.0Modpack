@@ -571,6 +571,21 @@ hash = "dbf5e45e3cc34db57b8013cb57d14b229aad7c23f036b0aa56c62e8ccb4ab2f7"
 metafile = true
 
 [[files]]
+file = "mods/polymorph.pw.toml"
+hash = "f3d0eef1060cf11deef98cbceb4d77258c9efb43a27268d93b7cb12cd0d8abaa"
+metafile = true
+
+[[files]]
+file = "mods/polymorph_plus.pw.toml"
+hash = "4ae55a6f998ee0de5cb4d2a33286f97f74997ef1fc0146c0b9350dbf54da5f69"
+metafile = true
+
+[[files]]
+file = "mods/polymorphic-travelers-backpack.pw.toml"
+hash = "eac0825fbee099e9203d0bd02b6c13aa50b671f9b5b67a922798420cbe639fe2"
+metafile = true
+
+[[files]]
 file = "mods/prism-lib.pw.toml"
 hash = "a89c4580e0330472fa452fded74a03904a87760b719c011dedd17c96b89acd56"
 metafile = true
@@ -623,6 +638,11 @@ metafile = true
 [[files]]
 file = "mods/simply-swords.pw.toml"
 hash = "23f97e29395dbb9abeb78a553534e15ace875fa6d7ca993fadc86ec326a51a5b"
+metafile = true
+
+[[files]]
+file = "mods/simply-tents.pw.toml"
+hash = "6909e1c9c25a9832551c90d0283267ab84e5464be96584894f3a6909fb0a3da4"
 metafile = true
 
 [[files]]
