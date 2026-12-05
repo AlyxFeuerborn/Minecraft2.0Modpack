@@ -1,0 +1,17 @@
+filename = 'mysticrift_end_portal_recept-1.2.2-fabric-1.20.1.jar'
+name = 'Better End Portal Recipe'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.2'
+
+[download]
+hash = 'e4c6f65590a859298efe9855126704da24d709e6a02a6d63f863d235229e45903a48d5e28ee9f5c070560b25ed22788054b22c5ea18b0a2cfb9024128ca6123d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qUJabivF/versions/XeO4yXyq/mysticrift_end_portal_recept-1.2.2-fabric-1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'qUJabivF'
+version = 'XeO4yXyq'

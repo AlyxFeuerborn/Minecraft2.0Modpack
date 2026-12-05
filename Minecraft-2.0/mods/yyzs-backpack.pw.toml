@@ -1,0 +1,18 @@
+filename = 'yyzsbackpack-0.0.11-reborn+1.20.1.jar'
+name = 'yyzsbackpack'
+side = "both"
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.0.11-reborn+1.20.1'
+
+[download]
+hash = '3838c5633b82c03ba7dda81b7ee5725ecf9d4f045b415ff4e465152610f5713108b378f2209984b01bb7964cde845658795db36aefb767751adad44e1817baaa'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/zO7tsTJN/versions/mHFSAYGR/yyzsbackpack-0.0.11-reborn%2B1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'zO7tsTJN'
+version = 'mHFSAYGR'

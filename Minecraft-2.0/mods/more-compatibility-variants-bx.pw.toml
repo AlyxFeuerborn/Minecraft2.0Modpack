@@ -1,0 +1,17 @@
+filename = 'more-compatibility-variants-bx-1.0.3+1.20.1.jar'
+name = 'More Compatibility Variants (BetterEnd/BetterNether)'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.3+1.20.1+mod'
+
+[download]
+hash = 'a5d1ac51041debc2c15e9a9d1c7372f475ada430446cba0fe23a7f328e24a58a0eecc3245bea8c242a2524d02a21c46d4882e362d3de70ec13660ae287c5164c'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/DcLhPXwh/versions/yzxXk2CU/more-compatibility-variants-bx-1.0.3%2B1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'DcLhPXwh'
+version = 'yzxXk2CU'

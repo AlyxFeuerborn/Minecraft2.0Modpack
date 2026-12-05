@@ -1,0 +1,18 @@
+filename = 'EndsPhantasm-1.20.1-1.4.jar'
+name = "End's Phantasm"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.4'
+
+[download]
+hash = 'b2ccf3b14375187040adaba6aeb4c3b099ebe4e514016cf9e90b3701ee9578b74490203eb3f2c92658fb3bdf0805067f27efa1996ccdcc4e4265a008dde89a58'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/JGfljjtd/versions/qtp34uMv/EndsPhantasm-1.20.1-1.4.jar'
+
+[update.modrinth]
+mod-id = 'JGfljjtd'
+version = 'qtp34uMv'

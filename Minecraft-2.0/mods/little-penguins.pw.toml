@@ -1,0 +1,17 @@
+filename = 'template-mod-1.0.0.jar'
+name = 'Little Penguins'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20', '1.20.1', '1.20.1', '1.20.2', '1.20.2', '1.20.3', '1.20.3', '1.20.4', '1.20.4' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '35441df4a0fcfca0807c6a8dbe35c4f204529f4893cc25755bc8ddd6cea150b779410c73656222b5f3badd50fd7a13a5578e517714c1d87562f3b02af65c4f00'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/KRfoCqNt/versions/CzqXfGnl/template-mod-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'KRfoCqNt'
+version = 'CzqXfGnl'

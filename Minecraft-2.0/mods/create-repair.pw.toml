@@ -1,0 +1,18 @@
+filename = 'create_repair-fabric-1.20.1-1.3.0.jar'
+name = 'Create Repair'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.0'
+
+[download]
+hash = '4cd94c325a73d0a8022875bea28e0c872cd802fed5955696bf7a62bb4f7a687d21670df16d8f1c281cd1254f03165f1bc0fd90e5029bf7aabce7ae087b5b75d3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/G3K7UdxY/versions/vad6B14j/create_repair-fabric-1.20.1-1.3.0.jar'
+
+[update.modrinth]
+mod-id = 'G3K7UdxY'
+version = 'vad6B14j'

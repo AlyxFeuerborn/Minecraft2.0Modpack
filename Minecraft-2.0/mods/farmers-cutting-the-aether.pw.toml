@@ -1,0 +1,16 @@
+filename = 'farmers-cutting-the-aether-1.20.1-1.0-fabric.jar'
+name = "Farmer's Cutting: The Aether"
+side = "both"
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '[Fabric] FC: Aether 1.20.1-1.0'
+
+[download]
+hash = '76ab9b899e93f5a5a1d72c0ff2ecb0a6ab0aa4a6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 6215841
+project-id = 1149270

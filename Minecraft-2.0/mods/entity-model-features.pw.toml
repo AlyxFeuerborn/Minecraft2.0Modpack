@@ -1,0 +1,21 @@
+filename = 'entity_model_features-3.3.15-1.20.1-fabric.jar'
+name = 'Entity Model Features'
+side = "both"
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.3.15-fabric-1.20.1'
+
+[download]
+hash = '73c56dd39e124358a6bd76ceaa0916dfdc73b5f28594abd5e8772b7b4e9e342f2502d4f3c942d9801803039e4041bc06662fd97a94d850ed51cbb4d78813008e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4I1XuqiY/versions/eixNcXWc/entity_model_features-3.3.15-1.20.1-fabric.jar'
+
+[update.modrinth]
+mod-id = '4I1XuqiY'
+version = 'eixNcXWc'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BVzZfTc1'
+type = 'REQUIRED'

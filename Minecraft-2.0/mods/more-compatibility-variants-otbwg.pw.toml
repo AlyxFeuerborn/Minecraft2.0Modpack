@@ -1,0 +1,21 @@
+filename = 'More-Compatibility-Variants-OTBWG-1.0.4+1.20.1.jar'
+name = "More Compatibility Variants (Oh The Biomes We've Gone)"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.4+mod'
+
+[download]
+hash = '4325dee1bdb585bc12e18382e099f88fb0ace9444ab4de39971e6fc55023ee7529a99ef5e4ac94912bbdb592e5667df6b12c6518811006429aec108d63db9c8d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/jwSzLWcy/versions/gfeld6V3/More-Compatibility-Variants-OTBWG-1.0.4%2B1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'jwSzLWcy'
+version = 'gfeld6V3'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BzOTnuqM'
+type = 'REQUIRED'

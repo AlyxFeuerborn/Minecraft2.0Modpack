@@ -1,0 +1,17 @@
+filename = 'explore_ruins_aether-1.0.0-fabric-1.20.1.jar'
+name = 'Explore Ruins: The Aether - Dungeons & Structures'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = 'cc2a0c3c22cb80e6a1d15fc5ee913e5d750e3bd120780f6e7bfde680d93be9c85cd5ea1aad6ff68ddd7acd2c2ae0c9db00d98dad12da298b0103ee63a57cc2ad'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/spwhkPqk/versions/1tD3BviR/explore_ruins_aether-1.0.0-fabric-1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'spwhkPqk'
+version = '1tD3BviR'

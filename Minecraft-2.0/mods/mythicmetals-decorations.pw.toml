@@ -1,0 +1,17 @@
+filename = 'mythicmetals-decorations-0.6.4+1.20.1.jar'
+name = 'Mythic Metals Decorations'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.6.4+1.20.1'
+
+[download]
+hash = '568906f415af268a6888f1ee3ff5ca86531295fdf0a5729e9e2de865172af22648e71d229b6274ac6e86e0f88dba01247136c6588fcaaf7fc33a9df812e7db6b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Wtv23AFN/versions/o1KSpGlr/mythicmetals-decorations-0.6.4%2B1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'Wtv23AFN'
+version = 'o1KSpGlr'

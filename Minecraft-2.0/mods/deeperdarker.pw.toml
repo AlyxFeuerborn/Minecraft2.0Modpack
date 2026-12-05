@@ -1,0 +1,29 @@
+filename = 'deeperdarker-fabric-1.20-2.0.0-beta.3.jar'
+name = 'Deeper and Darker'
+side = "both"
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '2.0.0s-beta.3+1.20.1'
+
+[download]
+hash = '37bfa1a22934d242a1c44d7d2d1e5b028655ea072a2f3da2197646b3a6edfac0ccb14f26d5358de08861959ca5778d367321f249058b12013305cab1083a3a40'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fnAffV0n/versions/8Ozv11tJ/deeperdarker-fabric-1.20-2.0.0-beta.3.jar'
+
+[update.modrinth]
+mod-id = 'fnAffV0n'
+version = '8Ozv11tJ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'whpEuOPn'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ccKDOlHs'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

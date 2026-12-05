@@ -1,0 +1,21 @@
+filename = 'kissmod-2.0.0-alpha.3+mc1.20.1-fabric.jar'
+name = 'kiss'
+side = "both"
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '2.0.0-alpha.3+mc1.20.1-fabric'
+
+[download]
+hash = '7b53fcea0bc273df84e1b2d0ee1fcd07c321e4b318e0fd68ed1bc773855622a8b0f10aa2554c0415a412f6d79c347d527423b9fe07edafa5f05abab47498240d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/625eK1Si/versions/rzjK7lUe/kissmod-2.0.0-alpha.3%2Bmc1.20.1-fabric.jar'
+
+[update.modrinth]
+mod-id = '625eK1Si'
+version = 'rzjK7lUe'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

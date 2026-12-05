@@ -1,0 +1,17 @@
+filename = 'tameable_axolotls-1.0.4+1.20.1-1.20.4.jar'
+name = 'Tameable Axolotls'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.1', '1.20.2', '1.20.2', '1.20.3', '1.20.3', '1.20.4', '1.20.4' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.4+1.20.1-1.20.4'
+
+[download]
+hash = 'b8d982249f73ee046af5fb413986ba8233afab0d463d775241549b52f6030313a8a9f0d91258c71918035ec27310c29fba74b657c3b6604873487dcf6130e23f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/wvPMjAk8/versions/6xQXskeL/tameable_axolotls-1.0.4%2B1.20.1-1.20.4.jar'
+
+[update.modrinth]
+mod-id = 'wvPMjAk8'
+version = '6xQXskeL'

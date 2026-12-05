@@ -1,0 +1,24 @@
+filename = 'farmers-cutting-regions-unexplored-1.20.1-1.1b-fabric.jar'
+name = "Farmer's Cutting: Regions Unexplored"
+side = "both"
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[Fabric] FC: RU 1.20.1-1.1b'
+
+[download]
+hash = '1037cfc519fce309a8c431c04167bea1c76d9238'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 7642626
+project-id = 1133629
+
+[[x-prismlauncher-dependencies]]
+addonId = '993166'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '659110'
+type = 'REQUIRED'

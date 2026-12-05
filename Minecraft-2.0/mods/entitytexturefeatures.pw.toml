@@ -1,0 +1,18 @@
+filename = 'entity_texture_features-7.2.8-1.20.1-fabric.jar'
+name = 'Entity Texture Features'
+side = "both"
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '7.2.8-fabric-1.20.1'
+
+[download]
+hash = 'b85b5dc4a2bbdd8caeda57175b267de9e01d099988dc87d3f7c15eed873f81db43594016f8a3a05d9a65cbfe881a094eef8b1763e09064686a423b5cabc4b0fb'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BVzZfTc1/versions/Iv3z9nkZ/entity_texture_features-7.2.8-1.20.1-fabric.jar'
+
+[update.modrinth]
+mod-id = 'BVzZfTc1'
+version = 'Iv3z9nkZ'

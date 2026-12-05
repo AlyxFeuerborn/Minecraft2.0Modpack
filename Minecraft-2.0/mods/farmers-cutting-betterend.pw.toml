@@ -1,0 +1,16 @@
+filename = 'farmers-cutting-betterend-1.20.1-1.0.jar'
+name = "Farmer's Cutting: BetterEnd"
+side = "both"
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'FC: BE 1.20.1-1.0'
+
+[download]
+hash = '462309d163b4d75c1fedf35f4bbb26bf5998829f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update.curseforge]
+file-id = 5933613
+project-id = 1146834

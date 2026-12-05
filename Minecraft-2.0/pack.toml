@@ -1,0 +1,13 @@
+name = "Minecraft 2.0"
+author = "Alex"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a522fa48511fa493bfe8832811face22f0c40ae831cd5243dfc77c2a8973a95a"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.20.1"
