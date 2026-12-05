@@ -391,11 +391,6 @@ hash = "6f9b4a90a9331e8bbb374ff617e09bb9d12969e28d19ff0980a0fee28b905057"
 metafile = true
 
 [[files]]
-file = "mods/item-borders.pw.toml"
-hash = "37c5b0185c4a21e36600da1beb73a4f1c4f4523d8d2e8c1c41e56599f09ad685"
-metafile = true
-
-[[files]]
 file = "mods/item-interactions-mod.pw.toml"
 hash = "42192a4835544f3f205c6d0a98da4aa86f3214203a3fdad18534d909fcbc1f4a"
 metafile = true
@@ -571,18 +566,8 @@ hash = "dbf5e45e3cc34db57b8013cb57d14b229aad7c23f036b0aa56c62e8ccb4ab2f7"
 metafile = true
 
 [[files]]
-file = "mods/polymorph.pw.toml"
-hash = "f3d0eef1060cf11deef98cbceb4d77258c9efb43a27268d93b7cb12cd0d8abaa"
-metafile = true
-
-[[files]]
 file = "mods/polymorph_plus.pw.toml"
 hash = "4ae55a6f998ee0de5cb4d2a33286f97f74997ef1fc0146c0b9350dbf54da5f69"
-metafile = true
-
-[[files]]
-file = "mods/polymorphic-travelers-backpack.pw.toml"
-hash = "eac0825fbee099e9203d0bd02b6c13aa50b671f9b5b67a922798420cbe639fe2"
 metafile = true
 
 [[files]]
